@@ -68,7 +68,7 @@
     "@emotion/styled": "^11.14.1",
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/gui-components": "^10.4.9",
-    "@iobroker/types": "^7.2.5",
+    "@iobroker/types": "^8.0.4",
     "@mui/icons-material": "^9.6.0",
     "@mui/material": "^9.5.0",
     "@types/react": "^19.3.3",
